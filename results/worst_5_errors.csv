@@ -1,0 +1,6 @@
+id,question,source_hit,faithfulness_proxy,likely_failure
+G01,What is RAG?,False,0.0,retrieval failure
+G02,What is an embedding?,False,0.0,retrieval failure
+G03,What does top-k retrieval return?,False,0.0,retrieval failure
+G04,What is chunk overlap?,False,0.0,retrieval failure
+G05,What is metadata filtering?,False,0.0,retrieval failure
